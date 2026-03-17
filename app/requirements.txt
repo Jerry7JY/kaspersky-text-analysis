@@ -1,0 +1,20 @@
+# Core
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.4.0
+pydantic-settings>=2.1.0
+
+# File handling
+python-multipart>=0.0.6
+
+# Text processing (опционально)
+# pymorphy2>=0.9.1
+# pymorphy2-dicts-ru>=2.4.417127.4579844
+
+# Excel export
+XlsxWriter>=3.1.9
+
+# Dev (опционально)
+# pytest>=7.4.0
+# black>=23.9.0
+# mypy>=1.5.0
